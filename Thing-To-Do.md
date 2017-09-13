@@ -20,5 +20,7 @@ athlete_detail
 athleteController:
 * Delete athlete weight history when deleting a profile
 
+Database
+* add ability to associate a new athlete with a school
 
 
