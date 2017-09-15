@@ -5,7 +5,7 @@ General Layout
 General Variables
 * Athlete Model: change all relations to fname to first_name and lname to last_name
 
-athlete_form: 
+athlete_form/: 
 * gender: add select box
 * showweight: fix functionality
 * highrisk: fix functionality
@@ -15,7 +15,8 @@ athlete_form:
 * fix error handling
 
 athlete_detail
-* Use Modal for updating instead of redirected to new page 
+* Use Modal for updating instead of redirected to new page
+
 
 athleteController:
 * Delete athlete weight history when deleting a profile
