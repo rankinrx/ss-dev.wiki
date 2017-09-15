@@ -10,8 +10,8 @@ athlete_form/:
 * showweight: ~~fix functionality~~
 * highrisk: ~~fix functionality~~
 * bodyfat: show?
-* gradyr: update to only refect year (no day or month)
-* passcode: limit length to 7 characters
+* gradyr: ~~update to only refect year (no day or month~~
+* passcode: ~~limit length to 7 characters~~
 * fix error handling
 
 athlete_detail
