@@ -6,7 +6,7 @@ General Variables
 * Athlete (model): change all relations to fname to first_name and lname to last_name
 
 Page: athletes
-* **Outsource:** Add table view for athletes (Filter, Columns (show/hide), search)
+* **Outsource:** Add table view for athletes (Filter, Columns (show/hide), search functionality)
 * **Next Rev:** Add report functionality
 * **Next Rev:** Add ability upload athletes by excel
 
