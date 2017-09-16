@@ -5,21 +5,28 @@ General Layout
 General Variables
 * Athlete (model): change all relations to fname to first_name and lname to last_name
 
-athlete_form/: 
+Page: athletes
+* **Outsource:** Add table view for athletes (Filter, Columns (show/hide), search)
+* **Next Rev:** Add report functionality
+* **Next Rev:** Add ability upload athletes by excel
+
+Page: athlete_detail
+* Use Modal for updating instead of redirected to new page
+* Fix 'showweight' & 'highrisk' sliders
+* Fix format for sport, birthday, School
+* Implement a school capability to show a user only athletes associated with their school
+* **Outsource:** Add graph to display weight history (last week, month, 6-months, year)
+
+Page: athlete_form
 * gender:~~fix functionality~~
 * showweight: ~~fix functionality~~
 * highrisk: ~~fix functionality~~
 * bodyfat: show?
 * gradyr: ~~update to only refect year (no day or month~~
-* passcode: ~~limit length to 7 characters~~
+* passcode: ~~max length to 7 num~~, min length to 7 num
 * fix error handling
 
-athlete_detail
-* Use Modal for updating instead of redirected to new page
-* Fix 'showweight' & 'highrisk' sliders
-
-
-athleteController:
+Server: athleteController
 * Delete athlete weight history when deleting a profile
 
 Database
