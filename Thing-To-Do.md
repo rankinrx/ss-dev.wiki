@@ -26,6 +26,10 @@ Page: athlete_form
 * passcode: ~~max length to 7 num~~, min length to 7 num
 * fix error handling
 
+Page: Settings
+* add Initial/Exit & Initial/Initial messages
+* add Warning Section: delete all athletes
+
 Server: athleteController
 * Delete athlete weight history when deleting a profile
 
