@@ -2,8 +2,9 @@ General Layout
 * Normalize input forms (some have "form-signin" types
 * error handling on pages needs to be normalized
 
-General Variables
+General Coding
 * Athlete (model): change all relations to fname to first_name and lname to last_name
+* app.js: update express-validator methods
 
 Page: athletes
 * **Outsource:** Add table view for athletes (Filter, Columns (show/hide), search functionality)
