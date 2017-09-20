@@ -28,21 +28,23 @@ Page: athlete_form
 * fix error handling
 * add multi-select (delete, edit)
 
-Page: Settings
-* add Initial/Exit & Initial/Initial messages
-* add Warning Section: delete all athletes
-
 Page: Create Report
-* Save as template or choose option
+* Add Button: Save as template or choose option
 * Field: Select Athletes - Add Select All button, Select by user characteristic (dropdown with options)
-* Field: Include Figures: - Weight vs. Time, Weight (%) change vs. Time, Weight (#) change vs. Time
-- 
-* Field: Options: 
-
+* Field: Include Figures: change name to 'Create Figure' and use the same concept as 'Add Athlete field', add option for table/figure
+* Graph Options: Weight vs. Time, Weight (%) change vs. Time, Weight (#) change vs. Time. Data: Save & Pre/Post Data selected based on Figure options. 
+* Include Characteristics: Select by user characteristic (dropdown with options)
 Server: athleteController
 * Delete athlete weight history when deleting a profile
-
+* Date(s): Add time range
 Database
 * add ability to associate a new athlete with a school
 
+Page: View Report
+* Add Button: Print, Email 
 
+Page: Settings
+* ~~add Initial/Exit & Initial/Initial messages~~
+* add Warning Section: delete all athletes
+* Add 'Add Insights Field': 
+* Add 'Notificatoin Field': include phone/email fields
