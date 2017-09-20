@@ -6,11 +6,6 @@ General Coding
 * Athlete (model): change all relations to fname to first_name and lname to last_name
 * app.js: update express-validator methods
 
-Page: athletes
-* **Outsource:** Add table view for athletes (Filter, Columns (show/hide), search functionality)
-* **Next Rev:** Add report functionality
-* **Next Rev:** Add ability upload athletes by excel
-
 Page: athlete_detail
 * Use Modal for updating instead of redirected to new page
 * Fix 'showweight' & 'highrisk' sliders
@@ -47,4 +42,7 @@ Page: Settings
 * ~~add Initial/Exit & Initial/Initial messages~~
 * add Warning Section: delete all athletes
 * Add 'Add Insights Field': 
-* Add 'Notificatoin Field': include phone/email fields
+* Add 'Notification Field': include phone/email fields
+* Add Field Select Notification: (Real-time)
+* Single day has 2 weight measurements
+* Add notification field for practice start time - "Notify if athete does not weigh in"
