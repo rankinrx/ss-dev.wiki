@@ -22,14 +22,22 @@ Page: athlete_form
 * gender:~~fix functionality~~
 * showweight: ~~fix functionality~~
 * highrisk: ~~fix functionality~~
-* bodyfat: show?
+* bodyfat: add field (%)
 * gradyr: ~~update to only refect year (no day or month~~
-* passcode: ~~max length to 7 num~~, min length to 7 num
+* passcode: ~~max length to 7 num~~, min length to 7 num, add "xxxxxx"
 * fix error handling
+* add multi-select (delete, edit)
 
 Page: Settings
 * add Initial/Exit & Initial/Initial messages
 * add Warning Section: delete all athletes
+
+Page: Create Report
+* Save as template or choose option
+* Field: Select Athletes - Add Select All button, Select by user characteristic (dropdown with options)
+* Field: Include Figures: - Weight vs. Time, Weight (%) change vs. Time, Weight (#) change vs. Time
+- 
+* Field: Options: 
 
 Server: athleteController
 * Delete athlete weight history when deleting a profile
