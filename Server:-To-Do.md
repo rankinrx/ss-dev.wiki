@@ -6,16 +6,6 @@ General Coding
 * Athlete (model): change all relations to fname to first_name and lname to last_name
 * app.js: update express-validator methods
 
-Page: athlete_form
-* gender:~~fix functionality~~
-* showweight: ~~fix functionality~~
-* highrisk: ~~fix functionality~~
-* bodyfat: add field (%)
-* gradyr: ~~update to only refect year (no day or month~~
-* passcode: ~~max length to 7 num~~, min length to 7 num, add "xxxxxx"
-* fix error handling
-* add multi-select (delete, edit)
-
 Page: Create Report
 * Add Button: Save as template or choose option
 * Field: Select Athletes - Add Select All button, Select by user characteristic (dropdown with options)
