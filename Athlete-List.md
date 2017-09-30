@@ -1,8 +1,19 @@
+# File Info
 Route: dashboard
 Controller: athlete_controller
 View: athlete_ list
 
-* **Outsource:** Add table view for athletes list: Name, Age, Sport, Last Measured   (Filter, Columns (show/hide), search functionality)
-* **Outsource:** Add ability upload athletes by excel
-* **Next Rev:** Add report functionality
-* add multi-select (delete, edit)
+# In Progress
+
+# Outsource
+## Datatables
+* Default columns: Name, Age, Sport, Last Measured
+* Capability to single and multi-select
+* Delete selected athletes (are you sure window)
+* Create Report with selected athletes (Open 'Create Report' Page)
+* Add sort by columns feature (First Name, Last Name, Age, Gender, Graduation Year, Sport, High Risk, Weight Display)
+
+# Next Revision
+* Edit multiple entries by selecting 
+* Add report functionality
+* Able to upload athletes with excel file (need to look into how column format will be)
