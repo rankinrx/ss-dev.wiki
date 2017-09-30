@@ -4,7 +4,7 @@ Controller: athlete_controller
 View: athlete_ list  
 
 # In Progress
-EMPTY
+N/A
 
 # Outsource
 **Datatables**
