@@ -6,4 +6,3 @@ Page: athlete_form
 * gradyr: ~~update to only refect year (no day or month~~
 * passcode: ~~max length to 7 num~~, min length to 7 num, add "xxxxxx"
 * fix error handling
-* add multi-select (delete, edit)
