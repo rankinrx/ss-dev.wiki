@@ -1,13 +1,15 @@
 # File Info
-Route: dashboard
-Controller: athlete_controller
-View: athlete_ list
+Route: dashboard  
+Controller: athlete_controller  
+View: athlete_ list  
 
 # In Progress
+EMPTY
 
 # Outsource
-## Datatables
+**Datatables**
 * Default columns: Name, Age, Sport, Last Measured
+* Double-click row and open 'athlete-detail' page: http://localhost:3003/dashboard/athlete/{_id}
 * Capability to single and multi-select
 * Delete selected athletes (are you sure window)
 * Create Report with selected athletes (Open 'Create Report' Page)
