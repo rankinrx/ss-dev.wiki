@@ -13,6 +13,7 @@
 * fix error handling
 
 # Outsource
+N/A
 
 # Next Revision
 * Remove this page and allow updates via athlete_detail
