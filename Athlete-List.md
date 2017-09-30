@@ -1,7 +1,7 @@
 # File Info
-Route: dashboard  
-Controller: athlete_controller  
-View: athlete_ list  
+**Route**: dashboard  
+**Controller**: athlete_controller  
+**View**: athlete_ list  
 
 # In Progress
 N/A
