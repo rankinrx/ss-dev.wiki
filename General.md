@@ -5,3 +5,7 @@ General Layout
 General Coding
 * Athlete (model): change all relations to fname to first_name and lname to last_name
 * app.js: update express-validator methods
+
+Database
+* Implement a school capability to show a user only athletes associated with their school
+
